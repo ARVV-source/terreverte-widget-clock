@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "arvv.widget.clock",
+        "Name": "ARVV Clock Widget",
+        "Name[es]": "ARVV Widget Reloj",
+        "Description": "Big time and date on the wallpaper",
+        "Description[es]": "Hora grande y fecha sobre el fondo",
+        "Icon": "preferences-system-time",
+        "Category": "Date and Time",
+        "License": "GPL-3.0-or-later",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

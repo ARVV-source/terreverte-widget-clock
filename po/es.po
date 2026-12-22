@@ -1,0 +1,15 @@
+# Spanish translation of ARVV Clock Widget.
+# SPDX-License-Identifier: GPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_arvv.widget.clock\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Qt date format for the date line. Day and month names follow the system locale.
+msgctxt "date format, Qt QDateTime syntax"
+msgid "dddd, MMMM d"
+msgstr "dddd d 'de' MMMM"
