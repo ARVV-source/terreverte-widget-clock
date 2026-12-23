@@ -55,9 +55,9 @@ for po in sorted(po_dir.glob('*.po')):
 PY
 }
 
-compile_translations "$here/po" "$here/package/contents/locale" plasma_applet_arvv.widget.clock
+compile_translations "$here/po" "$here/package/contents/locale" plasma_applet_terreverte.widget.clock
 
-target=${XDG_DATA_HOME:-$HOME/.local/share}/plasma/plasmoids/arvv.widget.clock
+target=${XDG_DATA_HOME:-$HOME/.local/share}/plasma/plasmoids/terreverte.widget.clock
 updated=no
 if [[ ! -d $target ]]; then
   kpackagetool6 -t Plasma/Applet -i package

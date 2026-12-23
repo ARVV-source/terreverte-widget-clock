@@ -1,8 +1,8 @@
-# Spanish translation of ARVV Clock Widget.
+# Spanish translation of Terreverte Clock Widget.
 # SPDX-License-Identifier: GPL-3.0-or-later
 msgid ""
 msgstr ""
-"Project-Id-Version: plasma_applet_arvv.widget.clock\n"
+"Project-Id-Version: plasma_applet_terreverte.widget.clock\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"

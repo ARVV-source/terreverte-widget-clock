@@ -1,9 +1,9 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "arvv.widget.clock",
-        "Name": "ARVV Clock Widget",
-        "Name[es]": "ARVV Widget Reloj",
+        "Id": "terreverte.widget.clock",
+        "Name": "Terreverte Clock Widget",
+        "Name[es]": "Terreverte Widget Reloj",
         "Description": "Big time and date on the wallpaper",
         "Description[es]": "Hora grande y fecha sobre el fondo",
         "Icon": "preferences-system-time",

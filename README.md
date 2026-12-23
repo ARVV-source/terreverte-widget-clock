@@ -1,4 +1,4 @@
-# ARVV Clock Widget
+# Terreverte Clock Widget
 
 A big clock and the date for the KDE Plasma 6 desktop, with no box. It uses the system font and colors. It updates once per minute.
 
